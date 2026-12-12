@@ -1,0 +1,12 @@
+{
+  "domain": "thermomax_cloud",
+  "name": "Thermomax Cloud (Kosner heat pumps)",
+  "codeowners": ["@oecheverr"],
+  "config_flow": true,
+  "documentation": "https://github.com/oecheverr/ha-thermomax-cloud",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/oecheverr/ha-thermomax-cloud/issues",
+  "requirements": [],
+  "version": "0.3.0"
+}

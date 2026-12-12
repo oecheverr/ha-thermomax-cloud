@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cuenta de Thermomax",
+        "description": "Cuenta (correo o teléfono) y contraseña de la app Thermomax. La contraseña se guarda cifrada.",
+        "data": {
+          "username": "Cuenta (correo o teléfono)",
+          "password": "Contraseña"
+        }
+      },
+      "device": {
+        "title": "Elige la aerotermia",
+        "description": "Aerotermias encontradas en tus casas. Si la tuya no aparece (puede pasar en casas que te han compartido), elige \"Otro\".",
+        "data": {
+          "device_id": "Aerotermia"
+        }
+      },
+      "manual": {
+        "title": "Buscar la aerotermia por su clave",
+        "description": "Escribe la clave de 12 caracteres del módulo WiFi de la aerotermia (letras y números, por ejemplo 0A1B2C3D4E5F). En el README se explica dónde encontrarla.",
+        "data": {
+          "device_key": "Clave del equipo"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Volver a entrar",
+        "description": "La nube de Thermomax ha rechazado la contraseña guardada. Escríbela otra vez.",
+        "data": {
+          "password": "Contraseña"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Cuenta o contraseña incorrectas",
+      "cannot_connect": "No se pudo conectar con la nube de Thermomax (mira el registro)",
+      "device_not_found": "No hay ninguna aerotermia con esa clave"
+    },
+    "abort": {
+      "already_configured": "Esta aerotermia ya está configurada",
+      "reauth_successful": "Has vuelto a entrar"
+    }
+  },
+  "entity": {
+    "switch": {
+      "heating": {
+        "name": "Calefacción"
+      }
+    }
+  }
+}

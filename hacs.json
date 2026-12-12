@@ -1,0 +1,6 @@
+{
+  "name": "Thermomax Cloud (Kosner heat pumps)",
+  "homeassistant": "2024.11.0",
+  "render_readme": true,
+  "country": ["ES"]
+}

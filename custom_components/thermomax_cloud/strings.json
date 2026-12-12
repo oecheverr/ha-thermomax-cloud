@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Thermomax account",
+        "description": "Account (email or phone) and password of the Thermomax app. The password is stored encrypted.",
+        "data": {
+          "username": "Account (email or phone)",
+          "password": "Password"
+        }
+      },
+      "device": {
+        "title": "Choose the heat pump",
+        "description": "Heat pumps found in your homes. If yours is not listed (it can happen in homes shared with you), choose \"Other\".",
+        "data": {
+          "device_id": "Heat pump"
+        }
+      },
+      "manual": {
+        "title": "Find the heat pump by its key",
+        "description": "Enter the 12-character key of the heat pump's WiFi module (letters and numbers, for example 0A1B2C3D4E5F). See the README for where to find it.",
+        "data": {
+          "device_key": "Device key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "The Thermomax cloud rejected the saved password. Enter it again.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong account or password",
+      "cannot_connect": "Could not connect to the Thermomax cloud (see the log)",
+      "device_not_found": "No heat pump found with that key"
+    },
+    "abort": {
+      "already_configured": "This heat pump is already configured",
+      "reauth_successful": "Signed in again"
+    }
+  },
+  "entity": {
+    "switch": {
+      "heating": {
+        "name": "Heating"
+      }
+    }
+  }
+}
