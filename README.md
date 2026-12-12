@@ -33,7 +33,16 @@ for heat, and off when it does not.
 
 ## Installation
 
-### With HACS (recommended)
+### Home Assistant 2026.11 or newer (Marketplace)
+
+1. Go to **Settings → Marketplace**.
+2. Top right: **Add from link**.
+3. GitHub link: `oecheverr/ha-thermomax-cloud` → **Add**. If asked, connect a GitHub
+   account (free; it gets no access to anything private) and choose type **Integration**.
+4. Open **Thermomax Cloud** and install it.
+5. Restart Home Assistant.
+
+### Older versions, with HACS
 
 1. In Home Assistant open **HACS**.
 2. Menu (three dots, top right) → **Custom repositories**.

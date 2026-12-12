@@ -34,9 +34,18 @@ casa pide calor y la apaga cuando deja de pedirlo.
 
 ## Instalación
 
-### Con HACS (recomendado)
+### Home Assistant 2026.11 o posterior (Marketplace)
 
-HACS es la "tienda" de añadidos de Home Assistant.
+1. Ve a **Ajustes → Marketplace**.
+2. Arriba a la derecha: **Añadir desde enlace**.
+3. Enlace de GitHub: `oecheverr/ha-thermomax-cloud` → **Añadir**. Si te lo pide, conecta
+   una cuenta de GitHub (es gratis y no da acceso a nada privado) y elige el tipo **Integración**.
+4. Abre **Thermomax Cloud** e instálala.
+5. Reinicia Home Assistant.
+
+### Versiones anteriores, con HACS
+
+HACS era la "tienda" de añadidos de Home Assistant antes del Marketplace.
 
 1. En Home Assistant abre **HACS**.
 2. Menú (tres puntos, arriba a la derecha) → **Repositorios personalizados**.
